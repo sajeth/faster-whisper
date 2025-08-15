@@ -1,0 +1,10 @@
+services:
+  fastwhisper:
+    build: .
+    image: fastwhisper:latest
+#    volumes:
+#      - ./audio:/app/audio
+    ports:
+      - "10300:10300"
+    environment:
+      - DEBUG=false

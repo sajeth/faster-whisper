@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  faster-whisper:
+    build: .
+    volumes:
+      - ./audio:/app/audio:Z
+    devices:
+      - /dev/nvidia0
+      - /dev/nvidiactl
+      - /dev/nvidia-uvm
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all

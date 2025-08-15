@@ -1,6 +1,6 @@
-transformers
-jiwer
-datasets
-memory_profiler
-py3nvml
-pytubefix
+transformers>=4.46
+jiwer>=3.0
+datasets>=3.1
+memory_profiler>=0.61
+py3nvml>=0.2.7
+pytubefix>=6.17

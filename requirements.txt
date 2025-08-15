@@ -1,6 +1,8 @@
-ctranslate2>=4.0,<5
-huggingface_hub>=0.13
-tokenizers>=0.13,<1
-onnxruntime>=1.14,<2 
-av>=11
-tqdm
+ctranslate2>=4.5,<5
+huggingface_hub>=0.26
+tokenizers>=0.20,<1
+onnxruntime>=1.19,<2
+av>=13
+tqdm>=4.66
+flask>=2.0
+gunicorn>=20.0
